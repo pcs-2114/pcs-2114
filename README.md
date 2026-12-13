@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/pcs-2114">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=5+years+building+data+pipelines;Azure+%7C+Databricks+%7C+Microsoft+Fabric+%7C+AWS;Financial+services+%26+energy%2Futilities+data;MS+Data+Science+%40+Arizona+State+University" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=5+years+building+data+pipelines;Open+to+Data+Eng+%7C+Forward+Deployed+%7C+Data+Science+%7C+Research+roles;Azure+%7C+Databricks+%7C+Microsoft+Fabric+%7C+AWS;Financial+services+%26+energy%2Futilities+data;MS+Data+Science+%40+Arizona+State+University" alt="Typing SVG" />
   </a>
 </p>
 
@@ -30,7 +30,8 @@ class Chandra:
                    "AWS AI Practitioner"]
     building    = ["Multi-agent delivery pipelines (LangGraph)",
                    "Reusable pipeline templates", "Utility-data ingestion"]
-    open_to     = "Data Engineering roles"
+    open_to     = ["Data Engineering", "Forward Deployed Engineering",
+                   "Data Science", "Research"]
 ```
 
 ### 🛠️ Tech stack
@@ -63,7 +64,6 @@ class Chandra:
 | [**voice-agent-claude-code**](https://github.com/pcs-2114/voice-agent-claude-code) | Hands-free voice control for Claude Code: local wake word, Whisper speech-to-text and TTS, plus a token-secured phone bridge | Python · faster-whisper · Flask |
 | [**PySpark Play Store Aggregation**](https://github.com/pcs-2114/Segwise_assignment) | Spark job that bins numeric fields and counts apps across 12-attribute combinations, exported to CSV | PySpark · Spark SQL |
 | [**E-Commerce Customer Segmentation**](https://github.com/pcs-2114/Data-Mining) | K-Means segments, 11 classifiers benchmarked, plus an ablation on behavioral features | scikit-learn · XGBoost |
-| **Sensagrate – Sensor Fusion Visualization** 🔒 | Real-time traffic-intersection sensor fusion with a desktop visualizer *(private / proprietary)* | Python |
 
 ### 🔨 Currently building
 
