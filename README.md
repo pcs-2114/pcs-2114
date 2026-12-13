@@ -11,8 +11,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/pavulurishekhar2114"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <img src="https://komarev.com/ghpvc/?username=pcs-2114&style=for-the-badge&color=0e75b6&label=Profile+views" />
 </p>
 
@@ -29,7 +27,8 @@ class Chandra:
     certs       = ["Microsoft Fabric Data Engineer Associate",
                    "AWS Solutions Architect – Associate",
                    "AWS AI Practitioner"]
-    building    = "Reusable pipeline templates & an automated utility-data ingestion tool"
+    building    = ["Multi-agent delivery pipelines (LangGraph)",
+                   "Reusable pipeline templates", "Utility-data ingestion"]
     open_to     = "Data Engineering roles"
 ```
 
@@ -47,17 +46,29 @@ class Chandra:
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
 </p>
 
 ### 🚀 Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**utility-data-ingestion**](https://github.com/pcs-2114/utility-data-ingestion) | Automated ingestion of energy-usage data from provider portals, APIs & local files into a database | Python · Airflow · Postgres · Docker |
-| [**pipeline-templates**](https://github.com/pcs-2114/pipeline-templates) | Config-driven medallion (bronze/silver/gold) pipeline templates with data-quality checks | PySpark · Databricks · Fabric |
-| [**stock-analyzer**](https://github.com/pcs-2114/stock-analyzer) | 26 years of market data, research-based models & scenario analysis | Python · Pandas · Streamlit |
-| [**sensor-fusion-visualization**](https://github.com/pcs-2114/sensor-fusion-visualization) | Real-time traffic-intersection sensor fusion with a desktop visualizer | Python |
-| [**leetcode-solutions**](https://github.com/pcs-2114/leetcode-solutions) | Solutions organized by pattern, incl. a SQL track | Python · SQL |
+| [**agent-firm**](https://github.com/pcs-2114/agent-firm) | Multi-agent software delivery pipeline: architect → QA-first tests → developer → deterministic gates → review → merge, with per-run budgets, spend metering and model escalation. Runs free on a local model | Python · LangGraph · Ollama / Claude · Postgres · Docker |
+| [**job-board-scanner**](https://github.com/pcs-2114/job-board-scanner) | Ingests ~570 employers' career sites in parallel: auto-detects each job board (Greenhouse, Lever, Workday, …), normalises postings, scores matches, flags visa sponsorship, exports to Excel | Python · requests · pandas · openpyxl |
+| [**roadlens-damage-model**](https://github.com/pcs-2114/roadlens-damage-model) | On-device road damage detection (cracks and potholes): YOLO26n trained on RDD2022, exported to TFLite for an Android app, with a Python inference CLI | YOLO · TensorFlow Lite · Colab |
+| [**voice-agent-claude-code**](https://github.com/pcs-2114/voice-agent-claude-code) | Hands-free voice control for Claude Code: local wake word, Whisper speech-to-text and TTS, plus a token-secured phone bridge | Python · faster-whisper · Flask |
+| [**PySpark Play Store Aggregation**](https://github.com/pcs-2114/Segwise_assignment) | Spark job that bins numeric fields and counts apps across 12-attribute combinations, exported to CSV | PySpark · Spark SQL |
+| [**E-Commerce Customer Segmentation**](https://github.com/pcs-2114/Data-Mining) | K-Means segments, 11 classifiers benchmarked, plus an ablation on behavioral features | scikit-learn · XGBoost |
+| **Sensagrate – Sensor Fusion Visualization** 🔒 | Real-time traffic-intersection sensor fusion with a desktop visualizer *(private / proprietary)* | Python |
+
+### 🔨 Currently building
+
+- **Utility data ingestion**: automated pull of energy-usage data from provider portals, APIs and files into a database
+- **Pipeline templates**: config-driven medallion (bronze/silver/gold) pipelines for Databricks / Fabric
+- **Stock analyzer**: 26 years of market data with research-based models and scenario analysis
 
 ### 📊 GitHub activity
 
@@ -70,12 +81,6 @@ class Chandra:
 </p>
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=pcs-2114&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</p>
-
-### 🧩 LeetCode
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" />
 </p>
 
 ### 🐍 Contribution snake
