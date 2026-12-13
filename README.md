@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/pcs-2114">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=5+years+building+data+pipelines;Open+to%3A+Data+Eng+%C2%B7+FDE+%C2%B7+Data+Science+%C2%B7+Research;Azure+%7C+Databricks+%7C+Microsoft+Fabric+%7C+AWS;Financial+services+%26+energy%2Futilities+data;MS+Data+Science+%40+Arizona+State+University" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=6+years+building+data+pipelines;Open+to%3A+Data+Eng+%C2%B7+FDE+%C2%B7+Data+Science+%C2%B7+Research;Azure+%7C+Databricks+%7C+Microsoft+Fabric+%7C+AWS;Financial+services+%26+energy%2Futilities+data;MS+Data+Science+%40+Arizona+State+University" alt="Typing SVG" />
   </a>
 </p>
 
