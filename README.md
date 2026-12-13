@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/pavulurishekhar2114"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=pcs-2114&style=for-the-badge&color=0e75b6&label=Profile+views" />
+  <a href="mailto:pchandrashekhar21@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
@@ -21,7 +22,7 @@
 ```python
 class Chandra:
     role        = "Data Engineer"
-    experience  = "~5 years — Accenture · Exusia · MAQ Software"
+    experience  = "~6 years — ASU · Accenture · Exusia · MAQ Software"
     domains     = ["Financial Services", "Energy & Utilities"]
     education   = "MS, Data Science, Analytics & Engineering — Arizona State University"
     certs       = ["Microsoft Fabric Data Engineer Associate",
