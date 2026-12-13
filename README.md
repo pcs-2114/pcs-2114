@@ -71,17 +71,21 @@ class Chandra:
 - **Pipeline templates**: config-driven medallion (bronze/silver/gold) pipelines for Databricks / Fabric
 - **Stock analyzer**: 26 years of market data with research-based models and scenario analysis
 
-### 📊 GitHub activity
+### 📈 Highlights
+
+| | |
+|---|---|
+| 🤖 **9-stage LangGraph agent pipeline** | QA-first tests, deterministic gates, per-run budgets and model escalation, runnable for $0 on a local model ([agent-firm](https://github.com/pcs-2114/agent-firm)) |
+| 🌐 **~570 employers · 9 job-board integrations** | Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Eightfold, Amazon + JSON-LD fallback, scanned in parallel ([job-board-scanner](https://github.com/pcs-2114/job-board-scanner)) |
+| 📱 **0.533 mAP@50 on-device detector** | YOLO26n trained on RDD2022, exported to a ~10 MB TFLite model for Android ([roadlens-damage-model](https://github.com/pcs-2114/roadlens-damage-model)) |
+| 🎙️ **Fully local voice pipeline** | Wake word → Whisper → Claude Code → speech, plus a token-secured phone bridge ([voice-agent-claude-code](https://github.com/pcs-2114/voice-agent-claude-code)) |
+| ✅ **Every project is tested** | Automated test suites run on every push with GitHub Actions |
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pcs-2114&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pcs-2114&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pcs-2114&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pcs-2114&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <a href="https://github.com/pcs-2114/agent-firm/actions"><img src="https://github.com/pcs-2114/agent-firm/actions/workflows/ci.yml/badge.svg" alt="agent-firm tests" /></a>
+  <a href="https://github.com/pcs-2114/job-board-scanner/actions"><img src="https://github.com/pcs-2114/job-board-scanner/actions/workflows/ci.yml/badge.svg" alt="job-board-scanner tests" /></a>
+  <a href="https://github.com/pcs-2114/roadlens-damage-model/actions"><img src="https://github.com/pcs-2114/roadlens-damage-model/actions/workflows/ci.yml/badge.svg" alt="roadlens tests" /></a>
+  <a href="https://github.com/pcs-2114/voice-agent-claude-code/actions"><img src="https://github.com/pcs-2114/voice-agent-claude-code/actions/workflows/ci.yml/badge.svg" alt="voice-agent tests" /></a>
 </p>
 
 ### 🐍 Contribution snake
