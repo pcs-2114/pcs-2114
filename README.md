@@ -82,10 +82,10 @@ class Chandra:
 | ✅ **Every project is tested** | Automated test suites run on every push with GitHub Actions |
 
 <p align="center">
-  <a href="https://github.com/pcs-2114/agent-firm/actions"><img src="https://img.shields.io/github/actions/workflow/status/pcs-2114/agent-firm/ci.yml?branch=main&label=agent--firm%20tests&logo=githubactions&logoColor=white" alt="agent-firm tests" /></a>
-  <a href="https://github.com/pcs-2114/job-board-scanner/actions"><img src="https://img.shields.io/github/actions/workflow/status/pcs-2114/job-board-scanner/ci.yml?branch=main&label=job--board--scanner%20tests&logo=githubactions&logoColor=white" alt="job-board-scanner tests" /></a>
+  <a href="https://github.com/pcs-2114/agent-firm/actions"><img src="https://img.shields.io/github/actions/workflow/status/pcs-2114/agent-firm/ci.yml?branch=main&label=agent-firm%20tests&logo=githubactions&logoColor=white" alt="agent-firm tests" /></a>
+  <a href="https://github.com/pcs-2114/job-board-scanner/actions"><img src="https://img.shields.io/github/actions/workflow/status/pcs-2114/job-board-scanner/ci.yml?branch=main&label=job-board-scanner%20tests&logo=githubactions&logoColor=white" alt="job-board-scanner tests" /></a>
   <a href="https://github.com/pcs-2114/roadlens-damage-model/actions"><img src="https://img.shields.io/github/actions/workflow/status/pcs-2114/roadlens-damage-model/ci.yml?branch=main&label=roadlens%20tests&logo=githubactions&logoColor=white" alt="roadlens tests" /></a>
-  <a href="https://github.com/pcs-2114/voice-agent-claude-code/actions"><img src="https://img.shields.io/github/actions/workflow/status/pcs-2114/voice-agent-claude-code/ci.yml?branch=main&label=voice--agent%20tests&logo=githubactions&logoColor=white" alt="voice-agent tests" /></a>
+  <a href="https://github.com/pcs-2114/voice-agent-claude-code/actions"><img src="https://img.shields.io/github/actions/workflow/status/pcs-2114/voice-agent-claude-code/ci.yml?branch=main&label=voice-agent%20tests&logo=githubactions&logoColor=white" alt="voice-agent tests" /></a>
 </p>
 
 <!-- ===== FOOTER ===== -->
